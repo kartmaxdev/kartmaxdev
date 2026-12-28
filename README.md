@@ -1,4 +1,4 @@
-# Hi, I'm Karthik A
+# Hi, I'm Karthik
 
 BCA graduate exploring DevOps, cloud infrastructure and automation. I'm documenting my 90-day engineering journey through hands-on projects.
 
